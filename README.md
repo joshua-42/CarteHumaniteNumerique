@@ -63,6 +63,7 @@ __Troyes__ :Ville moyenne où se déroulait la foire du champagne
 
 ## Auteur :
 __Nom__ : Douglass
+
 __Établissement__ :42 Angoulême
 
 ---
